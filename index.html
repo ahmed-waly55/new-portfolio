@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ahmed Waly — Full-Stack Developer specializing in Angular and Node.js." />
+  <title>Ahmed Waly | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Ahmed WalY</a>
+
+    <nav class="nav-pill" id="nav-pill">
+      <a href="#home"         class="nav-link active">Home</a>
+      <a href="#about"        class="nav-link">About</a>
+      <a href="#education"    class="nav-link">Education</a>
+      <a href="#skills"       class="nav-link">Skills</a>
+      <a href="#experience"   class="nav-link">Experience</a>
+      <a href="#services"     class="nav-link">Services</a>
+      <a href="#projects"     class="nav-link">Projects</a>
+      <a href="#testimonials" class="nav-link">Testimonials</a>
+    </nav>
+
+    <a href="#contact" class="contact-btn">
+      Contact
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+        <path d="M2 2h10M12 2v10M2 12L12 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#home"         class="mob-link">Home</a>
+    <a href="#about"        class="mob-link">About</a>
+    <a href="#education"    class="mob-link">Education</a>
+    <a href="#skills"       class="mob-link">Skills</a>
+    <a href="#experience"   class="mob-link">Experience</a>
+    <a href="#services"     class="mob-link">Services</a>
+    <a href="#projects"     class="mob-link">Projects</a>
+    <a href="#testimonials" class="mob-link">Testimonials</a>
+    <a href="#contact"      class="mob-link mob-contact">Contact</a>
+  </div>
+
+  <main>
+
+    <!-- ===== HOME ===== -->
+    <section class="home" id="home">
+      <!-- Particle canvas background -->
+      <canvas class="bg-canvas" id="bg-canvas" aria-hidden="true"></canvas>
+      <!-- Subtle grid overlay -->
+      <div class="bg-grid" aria-hidden="true"></div>
+
+      <div class="home-inner">
+
+        <!-- Left: Text -->
+        <div class="home-text">
+          <p class="greeting">Hello, I'm</p>
+          <h1 class="name">
+            Ahmed Waly
+          </h1>
+          <div class="typing-row">
+            <span class="typing-prefix">I'm a&nbsp;</span>
+            <span class="typed-text" id="typed-text"></span>
+            <span class="typed-cursor">|</span>
+          </div>
+          <p class="tagline">
+            Full-Stack Developer specializing in Angular and Node.js.
+          </p>
+          <div class="home-actions">
+            <a href="#projects" class="btn-primary">View My Work</a>
+            <a href="/assets/Ahmed Mohamed El-Sayed Ibrahim.pdf" class="btn-outline" download="Ahmed Waly CV.pdf">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 1v9M4 7l4 4 4-4M2 13h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Download CV
+            </a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/ahmed-waly55" class="social-icon" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/ahmed-waly55/" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="mailto:ahmedwaly074@gmail.com" class="social-icon" aria-label="Email" title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+            </a>
+            <a href="tel:+201202448108" class="social-icon" aria-label="Phone" title="Phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.8 9.5a19.79 19.79 0 01-3-8.57A2 2 0 012.81 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 9.91a16 16 0 006 6l.97-.97a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Photo -->
+        <div class="home-photo">
+          <div class="photo-glow" aria-hidden="true"></div>
+          <div class="photo-ring-outer" aria-hidden="true"></div>
+          <div class="photo-ring-inner" aria-hidden="true"></div>
+          <div class="photo-circle">
+            <img
+              src="image/me.jpg"
+              alt="Ahmed Waly — Full-Stack Developer"
+              class="photo-img"
+              loading="eager"
+            />
+          </div>
+          <!-- floating tech badges -->
+          <div class="badge badge-angular" aria-hidden="true">Angular</div>
+          <div class="badge badge-node"    aria-hidden="true">Node.js</div>
+        </div>
+
+      </div>
+
+      <!-- Scroll mouse -->
+      <a href="#about" class="scroll-mouse" aria-label="Scroll down">
+        <div class="mouse-body">
+          <div class="mouse-wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="sec-label">Get to Know Me</span><br>
+          <h2 class="sec-title">About Me</h2>
+        </div>
+        <div class="about-grid">
+
+          <!-- Left: Code icon card + stats row -->
+          <div class="about-left">
+            <div class="about-code-card">
+              <div class="code-icon" aria-hidden="true">
+                <svg viewBox="0 0 80 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M28 14L8 30L28 46" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M52 14L72 30L52 46" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="card-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+
+            <div class="about-stats-row">
+              <div class="astat">
+                <span class="astat-num" data-count="2">0</span><span class="astat-plus">+</span>
+                <span class="astat-lbl">Years Exp.</span>
+              </div>
+              <div class="astat-divider"></div>
+              <div class="astat">
+                <span class="astat-num" data-count="5">0</span><span class="astat-plus">+</span>
+                <span class="astat-lbl">Projects</span>
+              </div>
+              <div class="astat-divider"></div>
+              <div class="astat">
+                <span class="astat-num" data-count="3">0</span><span class="astat-plus">+</span>
+                <span class="astat-lbl">Trainings</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Text content -->
+          <div class="about-content">
+            <h3 class="about-headline">
+              A passionate <span class="hl-accent">Full-Stack Developer</span> specializing in
+              <span class="hl-accent">Angular &amp; Node.js</span>
+            </h3>
+            <p class="about-p">I'm Ahmed Waly, a dedicated Full-Stack Developer with hands-on experience in designing, developing, and maintaining modern web applications. I specialize in building robust applications using the MEAN stack (MongoDB, Express.js, Angular, Node.js).</p>
+            <p class="about-p">My journey began where I earned my BSc in Computer Science and Information. Since then, I've completed multiple intensive training programs and built diverse projects — including e-commerce platforms and an online payment system project developed in collaboration with Banque Misr.</p>
+            <div class="about-info-grid">
+              <div class="info-row"><span class="info-lbl">Name:</span><span class="info-val">Ahmed Waly</span></div>
+              <div class="info-row"><span class="info-lbl">Email:</span><span class="info-val">ahmedwaly074@gmail.com</span></div>
+              <div class="info-row"><span class="info-lbl">Location:</span><span class="info-val">Cairo, Egypt</span></div>
+              <div class="info-row"><span class="info-lbl">Availability:</span><span class="info-val avail">Open to Work</span></div>
+            </div>
+            <a href="/assets/Ahmed Mohamed El-Sayed Ibrahim.pdf" class="btn-primary" download>Ahmed Waly CV</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+      <!-- ===== EDUCATION ===== -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head">
+          <span class="sec-label">Education</span><br>
+          <h2 class="sec-title">My Academic Journey</h2>
+        </div>
+        <div class="exp-grid">
+          <div class="exp-card">
+            <div class="exp-icon"><img src="/image/university.png" style="width: 45px;" alt="university icon"></div>
+            <div class="exp-info">
+              <span class="exp-period">2021 – 2025</span>
+              <h3 class="exp-role">B.Sc. Computer Science</h3>
+              <p class="exp-company">AOU — Cairo, Egypt</p>
+              <div class="content">
+                <p>Graduation Project : <h5>Human Violence Detection system using Deep Learning, developing intelligent solutions for video analysis and automated violence recognition</h5></p>
+                <p>courses : <h5>OOP, Database, OS , Algorithm, and Data Structure</h5></p>
+              </div>
+            </div>
+          </div>
+          <div class="exp-card">
+            <div class="exp-icon">
+              <img src="/image/working-man.png" style="width: 45px;" alt="">
+            </div>
+            <div class="exp-info">
+              <span class="exp-period">2025 – present </span>
+              <h3 class="exp-role">Angular Frontend Developer</h3>
+              <p class="exp-company">DEPI — Remote</p>
+              <ul class="exp-list">
+                <li>Developed responsive UI components in Angular & RxJS</li>
+                <li>Integrated third-party APIs (Stripe, Firebase, Google Maps)</li>
+                <li>Collaborated with designers to implement pixel-perfect mockups</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+   
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="sec-label">Skills</span><br>
+          <h2 class="sec-title">My Tech Stack</h2>
+        </div>
+        <div class="skills-wrap">
+          <div class="skills-col">
+            <h3 class="skills-col-title">Frontend</h3>
+            <div class="skill-bar-list">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>Angular</span><span class="skill-pct">92%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-w="92"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>TypeScript</span><span class="skill-pct">88%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-w="88"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>HTML / CSS</span><span class="skill-pct">96%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-w="96"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>JavaScript</span><span class="skill-pct">90%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-w="90"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="skills-col">
+            <h3 class="skills-col-title">Backend & Tools</h3>
+            <div class="skill-bar-list">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>Node.js</span><span class="skill-pct">85%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-w="85"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>MongoDB</span><span class="skill-pct">80%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-w="80"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>Git / GitHub</span><span class="skill-pct">88%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-w="88"></div></div>
+              </div>
+             
+            </div>
+          </div>
+        </div>
+        <!-- Tech icon pills -->
+        <div class="tech-pills">
+          <span class="pill">Angular</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">MongoDB</span>
+          <span class="pill">Express</span>
+          <span class="pill">REST API</span>
+          <span class="pill">Git</span>
+          <span class="pill">SCSS</span>
+          <span class="pill">BootStrap</span>
+        </div>
+      </div>
+    </section>
+
+  
+     <!-- ===== EXPERIENCE ===== -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="sec-label">Experience</span><br>
+          <h2 class="sec-title">Work History</h2>
+        </div>
+        <div class="timeline">
+            <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tl-year">2025</span>
+              <h3 class="tl-title">Java Developer</h3>
+              <p class="tl-place">Banque Misr</p>
+              <p class="tl-desc">Completed a 1-month backend training at Banque Misr using Java Spring Boot, where I learned the fundamentals of backend development, application architecture, and building structured, maintainable web applications.</p>
+            </div>
+          </div>
+        
+            <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tl-year">2024</span>
+              <h3 class="tl-title">Mean Stack Developer</h3>
+              <p class="tl-place">Banque Misr</p>
+              <p class="tl-desc">Completed a 1-month Android development training at Banque Misr, where I built mobile application interfaces using Kotlin and Android Studio, focusing on UI design, activity lifecycle, and modern Android development practices.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tl-year">2024</span>
+              <h3 class="tl-title">Android Developer</h3>
+              <p class="tl-place">Banque Misr</p>
+              <p class="tl-desc">Completed a 1-month Android development training at Banque Misr, where I built mobile application interfaces using Kotlin and Android Studio, focusing on UI design, activity lifecycle, and modern Android development practices.</p>
+            </div>
+          </div>
+           <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tl-year">2023</span>
+              <h3 class="tl-title">Frontend Developer</h3>
+              <p class="tl-place">ITI – Information Technology Institute</p>
+              <p class="tl-desc">Completed a 1-month Frontend diploma focused on Angular, including building responsive applications, working with components, routing, and modern frontend best practices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="sec-label">Services</span><br>
+          <h2 class="sec-title">What I Offer</h2>
+        </div>
+        <div class="services-grid">
+          <div class="svc-card">
+            <div class="svc-icon">🌐</div>
+            <h3 class="svc-title">Web Development</h3>
+            <p class="svc-desc">Full-stack web applications from concept to deployment using modern Angular frontends and scalable Node.js backends.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon">📱</div>
+            <h3 class="svc-title">Responsive Design</h3>
+            <p class="svc-desc">Pixel-perfect, mobile-first interfaces that look flawless on every screen size and device.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon">⚡</div>
+            <h3 class="svc-title">API Development</h3>
+            <p class="svc-desc">Robust, well-documented REST APIs and backend architecture with authentication, caching, and proper error handling.</p>
+          </div>
+          <div class="svc-card">
+            <div class="svc-icon">🛠️</div>
+            <h3 class="svc-title">Code Review & Consulting</h3>
+            <p class="svc-desc">Technical consulting, code audits, and architecture reviews to improve performance and maintainability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="sec-label">Projects</span><br>
+          <h2 class="sec-title">My Work</h2>
+        </div>
+        <div class="projects-grid">
+          <div class="proj-card">
+            <div class="proj-img-wrap">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=360&fit=crop" alt="Analytics Dashboard" loading="lazy" />
+              <div class="proj-overlay">
+                <a href="#" class="proj-overlay-btn" rel="noopener">Live ↗</a>
+                <a href="#" class="proj-overlay-btn" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-tags"><span>Angular</span><span>Node.js</span><span>MongoDB</span></div>
+              <h3 class="proj-title">Analytics Dashboard</h3>
+              <p class="proj-desc">Real-time analytics platform with charts, filtering, and export features. Handles 2M+ data points.</p>
+            </div>
+          </div>
+          <div class="proj-card">
+            <div class="proj-img-wrap">
+              <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&h=360&fit=crop" alt="E-Commerce App" loading="lazy" />
+              <div class="proj-overlay">
+                <a href="#" class="proj-overlay-btn" rel="noopener">Live ↗</a>
+                <a href="#" class="proj-overlay-btn" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-tags"><span>Angular</span><span>Express</span><span>Stripe</span></div>
+              <h3 class="proj-title">E-Commerce Platform</h3>
+              <p class="proj-desc">Full-featured online store with cart, payment integration, admin panel, and inventory management.</p>
+            </div>
+          </div>
+          <div class="proj-card">
+            <div class="proj-img-wrap">
+              <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&h=360&fit=crop" alt="Chat App" loading="lazy" />
+              <div class="proj-overlay">
+                <a href="#" class="proj-overlay-btn" rel="noopener">Live ↗</a>
+                <a href="#" class="proj-overlay-btn" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-tags"><span>Angular</span><span>Socket.io</span><span>Node.js</span></div>
+              <h3 class="proj-title">Real-Time Chat App</h3>
+              <p class="proj-desc">WebSocket-based chat application with rooms, file sharing, and presence indicators.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- ===== CONTACT ===== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="sec-label">Contact</span><br>
+          <h2 class="sec-title">Let's Talk</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="contact-intro">Have a project, job opportunity, or just want to say hi? I'd love to hear from you. Let's build something amazing together.</p>
+            <div class="contact-items">
+              <div class="c-item">
+                <div class="c-icon">📧</div>
+                <div><span class="c-lbl">Email</span><a href="mailto:ahmed@example.com" class="c-val">ahmed@example.com</a></div>
+              </div>
+              <div class="c-item">
+                <div class="c-icon">📍</div>
+                <div><span class="c-lbl">Location</span><span class="c-val">Cairo, Egypt</span></div>
+              </div>
+              <div class="c-item">
+                <div class="c-icon">💼</div>
+                <div><span class="c-lbl">GitHub</span><a href="#" class="c-val">github.com/ahmedwaly</a></div>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="cf-row">
+              <div class="cf-group">
+                <label for="cf-name">Full Name</label>
+                <input type="text" id="cf-name" name="name" placeholder="Your name" />
+                <span class="cf-err" id="err-name"></span>
+              </div>
+              <div class="cf-group">
+                <label for="cf-email">Email</label>
+                <input type="email" id="cf-email" name="email" placeholder="your@email.com" />
+                <span class="cf-err" id="err-email"></span>
+              </div>
+            </div>
+            <div class="cf-group">
+              <label for="cf-subject">Subject</label>
+              <input type="text" id="cf-subject" name="subject" placeholder="Project inquiry" />
+              <span class="cf-err" id="err-subject"></span>
+            </div>
+            <div class="cf-group">
+              <label for="cf-msg">Message</label>
+              <textarea id="cf-msg" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+              <span class="cf-err" id="err-msg"></span>
+            </div>
+            <button type="submit" class="btn-primary btn-submit" id="cf-submit">
+              <span class="btn-txt">Send Message</span>
+              <span class="btn-spin" aria-hidden="true"></span>
+            </button>
+            <div class="cf-success" id="cf-success" role="status">
+              ✅ Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Ahmed WalY</span>
+        <p class="footer-copy">© <span id="yr"></span> Ahmed Waly. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon sm" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="#" class="social-icon sm" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
